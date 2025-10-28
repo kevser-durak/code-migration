@@ -1,0 +1,58 @@
+# SAS temporary and output files
+*.log
+*.lst
+*.sas7bdat
+*.sas7bcat
+*.sas7bndx
+*.sas7bitm
+*.sas7bmdb
+*.sas7bvew
+*.sas7bacs
+*.sas7baud
+*.sas7bidx
+*.sas7bpgm
+*.sas7bparm
+*.sas7bseg
+*.sas7bstr
+*.sas7bupd
+*.sas7burl
+*.sas7bweb
+*.sas7bxpt
+*.sas7bdat.lck
+*.sas7bcat.lck
+*.sas7bndx.lck
+*.sas7bitm.lck
+*.sas7bmdb.lck
+*.sas7bvew.lck
+*.sas7bacs.lck
+*.sas7baud.lck
+*.sas7bidx.lck
+*.sas7bpgm.lck
+*.sas7bparm.lck
+*.sas7bseg.lck
+*.sas7bstr.lck
+*.sas7bupd.lck
+*.sas7burl.lck
+*.sas7bweb.lck
+*.sas7bxpt.lck
+
+# Logs
+logs/
+*.log
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Build artifacts
+target/
+build/
