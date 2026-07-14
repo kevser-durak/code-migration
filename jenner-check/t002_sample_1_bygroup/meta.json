@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sample_1_bygroup",
+  "source_file": "sas/sample_1.sas",
+  "source_blob_sha": "d9ef783c5996c476d4080044ef3d3758e1502107",
+  "source_commit": "022cf044de66f33562d6071d0318013329b4f742",
+  "notes": "BY-group accumulation with first./last. and a sum statement over sales.transactions. The original reads an external SALES library; autoexec supplies a small mock sales.transactions (customer_id, amount), sorted by customer_id, so the author's DATA step runs unchanged. Added a PROC PRINT so the run shows the per-customer totals; the accumulation logic in the DATA step is byte-identical to sample_1.sas."
+}

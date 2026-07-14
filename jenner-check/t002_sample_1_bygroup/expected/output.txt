@@ -1,0 +1,9 @@
+                                                Total sales per customer
+
+  Obs  customer_id  total_sales
+    1         1001       225.75
+    2         1002       245.75
+    3         1003        107.5
+    4         1004          500
+    5         1005          100
+
