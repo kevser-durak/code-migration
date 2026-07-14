@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sample_2_proc_freq",
+  "source_file": "sas/sample_2.sas",
+  "source_blob_sha": "14d02bc93e72c9337be6fbf8e1f3af61b49520d0",
+  "source_commit": "022cf044de66f33562d6071d0318013329b4f742",
+  "notes": "PROC FREQ run three ways (all columns; TYPE and ORIGIN; TYPE*ORIGIN crosstab) on sashelp.cars. Self-contained, no data substitution needed; script.sas is byte-identical to the author's sample_2.sas. autoexec only adds options obs=100."
+}

@@ -1,0 +1,37 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260714T061458Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA sales_transactions
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote sales_transactions (12 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=sales_transactions
+
+NOTE: Read 12 rows from sales_transactions.
+NOTE: Wrote sales_transactions (12 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: Library SALES uses 1 concatenated paths.
+NOTE: DATA sales.transactions
+
+
+NOTE: Read 12 rows from sales_transactions.
+NOTE: Wrote sales.transactions (12 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.summary
+
+
+NOTE: Read 12 rows from sales.transactions.
+NOTE: Wrote work.summary (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.summary
+
+NOTE: PROC PRINT completed: 5 observations printed, 2 variables
